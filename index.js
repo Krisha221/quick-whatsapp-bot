@@ -67,6 +67,7 @@ const client = new Client({
     authStrategy: new LocalAuth(), // Persists session so you don't have to scan QR every time
     puppeteer: {
         headless: true, // Set to false if you want to see the browser for debugging
+        executablePath: '/usr/bin/chromium-browser',
         args: [
             '--no-sandbox',
             '--disable-setuid-sandbox',
